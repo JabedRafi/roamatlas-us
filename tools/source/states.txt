@@ -1,0 +1,50 @@
+AL|Alabama|Birmingham;Montgomery;Mobile;Huntsville;Tuscaloosa
+AK|Alaska|Anchorage;Juneau;Fairbanks;Sitka;Ketchikan
+AZ|Arizona|Phoenix;Tucson;Scottsdale;Flagstaff;Sedona
+AR|Arkansas|Little Rock;Fayetteville;Bentonville;Hot Springs;Fort Smith
+CA|California|Los Angeles;San Francisco;San Diego;Sacramento;San Jose;Santa Barbara;Palm Springs
+CO|Colorado|Denver;Colorado Springs;Boulder;Aspen;Fort Collins
+CT|Connecticut|Hartford;New Haven;Stamford;Mystic;Bridgeport
+DE|Delaware|Wilmington;Dover;Rehoboth Beach;Newark;Lewes
+FL|Florida|Miami;Orlando;Tampa;Jacksonville;Key West;Tallahassee
+GA|Georgia|Atlanta;Savannah;Augusta;Athens;Macon
+HI|Hawaii|Honolulu;Hilo;Kailua;Kahului;Lahaina
+ID|Idaho|Boise;Coeur d’Alene;Idaho Falls;Sun Valley;Pocatello
+IL|Illinois|Chicago;Springfield;Peoria;Naperville;Rockford
+IN|Indiana|Indianapolis;Fort Wayne;Bloomington;South Bend;Evansville
+IA|Iowa|Des Moines;Cedar Rapids;Iowa City;Davenport;Dubuque
+KS|Kansas|Wichita;Topeka;Kansas City;Lawrence;Manhattan
+KY|Kentucky|Louisville;Lexington;Bowling Green;Frankfort;Paducah
+LA|Louisiana|New Orleans;Baton Rouge;Lafayette;Shreveport;Lake Charles
+ME|Maine|Portland;Augusta;Bar Harbor;Bangor;Lewiston
+MD|Maryland|Baltimore;Annapolis;Frederick;Ocean City;Rockville
+MA|Massachusetts|Boston;Cambridge;Springfield;Salem;Worcester
+MI|Michigan|Detroit;Grand Rapids;Ann Arbor;Lansing;Traverse City
+MN|Minnesota|Minneapolis;Saint Paul;Duluth;Rochester;Stillwater
+MS|Mississippi|Jackson;Biloxi;Oxford;Hattiesburg;Tupelo
+MO|Missouri|St. Louis;Kansas City;Branson;Springfield;Columbia
+MT|Montana|Billings;Missoula;Bozeman;Helena;Whitefish
+NE|Nebraska|Omaha;Lincoln;Grand Island;Kearney;Norfolk
+NV|Nevada|Las Vegas;Reno;Henderson;Carson City;Boulder City
+NH|New Hampshire|Manchester;Concord;Portsmouth;Nashua;Keene
+NJ|New Jersey|Newark;Jersey City;Atlantic City;Trenton;Princeton
+NM|New Mexico|Albuquerque;Santa Fe;Las Cruces;Taos;Roswell
+NY|New York|New York City;Buffalo;Albany;Rochester;Syracuse;Niagara Falls
+NC|North Carolina|Charlotte;Raleigh;Asheville;Durham;Wilmington
+ND|North Dakota|Fargo;Bismarck;Grand Forks;Minot;Dickinson
+OH|Ohio|Columbus;Cleveland;Cincinnati;Toledo;Dayton
+OK|Oklahoma|Oklahoma City;Tulsa;Norman;Edmond;Lawton
+OR|Oregon|Portland;Eugene;Salem;Bend;Astoria
+PA|Pennsylvania|Philadelphia;Pittsburgh;Harrisburg;Lancaster;Erie
+RI|Rhode Island|Providence;Newport;Warwick;Pawtucket;Bristol
+SC|South Carolina|Charleston;Columbia;Greenville;Myrtle Beach;Spartanburg
+SD|South Dakota|Sioux Falls;Rapid City;Pierre;Deadwood;Aberdeen
+TN|Tennessee|Nashville;Memphis;Knoxville;Chattanooga;Gatlinburg
+TX|Texas|Houston;Austin;Dallas;San Antonio;Fort Worth;El Paso
+UT|Utah|Salt Lake City;Park City;Moab;Provo;St. George
+VT|Vermont|Burlington;Montpelier;Stowe;Rutland;Brattleboro
+VA|Virginia|Richmond;Virginia Beach;Norfolk;Alexandria;Charlottesville
+WA|Washington|Seattle;Spokane;Tacoma;Olympia;Bellingham
+WV|West Virginia|Charleston;Morgantown;Huntington;Harpers Ferry;Lewisburg
+WI|Wisconsin|Milwaukee;Madison;Green Bay;Eau Claire;Wisconsin Dells
+WY|Wyoming|Cheyenne;Jackson;Casper;Cody;Laramie
