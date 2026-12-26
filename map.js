@@ -10,7 +10,7 @@ for(const s of STATES){
 for(const s of STATES){
   let label=abbreviate.has(s.code)?s.code:s.name;
   const size=abbreviate.has(s.code)?9:Math.min(11,Math.max(8,75/label.length*1.25));
-  const t=svgEl("text",{x:s.x,y:s.y,class:"map-label","font-size":size},label);
+  const t=svgEl("text",{x:s.x,y:s.y,class:"map-label","font-size":size,"aria-hidden":"true"},label);
   map.append(t);labels[s.code]=t;
 }
 const compass=svgEl("g",{transform:"translate(852 49)","aria-hidden":"true"});
