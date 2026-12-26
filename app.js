@@ -21,7 +21,7 @@ $("reset").onclick=()=>{
 $("share").onclick=()=>{
   const encoded=btoa(unescape(encodeURIComponent(JSON.stringify(progress))));
   $("shareLink").value=location.href.split("#")[0]+"#map="+encoded;
-  $("copyStatus").textContent=location.protocol==="file:"?"This is a local file link. Host the site online to share it with others.":"";
+  $("copyStatus").textContent=location.protocol==="file:"?"This link points to a local file. Publish the site first to share it with others.":"";
   $("shareDialog").showModal();
 };
 $("copy").onclick=async()=>{
