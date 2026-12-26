@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>RoamAtlas — US Travel Map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="./" aria-label="RoamAtlas home">
+      <span class="brand-icon"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 23 14 8l4 8 3-5 6 12H6Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m11 17 3 2 3-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+      Roam<span>Atlas</span>
+    </a>
+    <div class="edition"><span class="edition-dot"></span> US edition</div>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <div class="eyebrow"><span class="eyebrow-line"></span> PERSONAL TRAVEL ATLAS</div>
+      <h1>Your US travel map<span class="period">.</span></h1>
+      <p>Every trip has a place. Mark the states and cities you’ve visited.</p>
+    </div>
+    <div class="progress-card">
+      <div class="ring" id="ring"><span id="percent">0%</span></div>
+      <div><strong>US explored</strong><div class="muted" id="progressText">0 of 50 states visited</div></div>
+    </div>
+  </section>
+  <div class="workspace">
+    <section class="map-card card" aria-labelledby="mapTitle">
+      <div class="card-head">
+        <div><div class="section-kicker">THE MAP</div><h2 id="mapTitle">United States</h2></div>
+        <button class="share" id="share"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Share map</button>
+      </div>
+      <div class="map-surface">
+        <svg id="map" viewBox="0 0 900 510" role="group" aria-label="Interactive map of the 50 US states"></svg>
+      </div>
+      <div class="map-foot">
+        <div class="legend"><span><i class="swatch visited"></i> Visited</span><span><i class="swatch unvisited"></i> Not visited</span><span><i class="swatch selected"></i> Selected</span></div>
+        <div class="map-hint">Select a state to explore</div>
+      </div>
+      <div class="stats">
+        <div><span class="stat-icon">◈</span><div><strong id="stateCount">0</strong><small>States visited</small></div></div>
+        <div><span class="stat-icon city-icon">⌂</span><div><strong id="cityCount">0</strong><small>Cities visited</small></div></div>
+        <div><span class="stat-icon left-icon">◎</span><div><strong id="leftCount">50</strong><small>States remaining</small></div></div>
+      </div>
+    </section>
+    <aside class="sidebar card" aria-label="State explorer">
+      <div class="side-head"><div class="section-kicker">YOUR JOURNAL</div><h2>State explorer</h2><p>Choose a state and check off its cities.</p></div>
+      <div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Search states or cities" aria-label="Search states or cities"></div>
+      <div id="detail"></div>
+      <div class="browse-head"><h3>All states</h3><span>50</span></div>
+      <div id="stateList" class="state-list"></div>
+    </aside>
+  </div>
+  <footer><span>RoamAtlas · Made for your travels</span><span>Progress stays in this browser <button id="reset">Reset progress</button></span></footer>
+</main>
+<dialog id="shareDialog"><form method="dialog"><h2>Share your map</h2><p>Anyone with this link can view a snapshot of your progress.</p><input id="shareLink" readonly aria-label="Share link"><div class="dialog-actions"><button type="button" id="copy">Copy link</button><button class="secondary" value="close">Close</button></div><p id="copyStatus" role="status"></p></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="core.js"></script><script src="map.js"></script><script src="journal.js"></script><script src="explorer.js"></script><script src="app.js"></script>
+</body>
+</html>
